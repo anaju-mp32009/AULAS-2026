@@ -1,0 +1,25 @@
+body {
+    font-family: "Times New Roman", serif;
+    color: #3D3D3D;
+}
+
+h1 {
+    background-color: #A9B7C0;
+    /* cinza-azulado */
+    color: #2F2F2F;
+    /* cinza escuro */
+    padding: 10px;
+}
+
+h2 {
+    border-bottom: 2px solid #000000;
+    padding-bottom: 5px;
+}
+
+figure {
+    text-align: center;
+    background-color: #DCDCDC;
+    color: #555555;
+    border: 1px solid #B0B0B0;
+    padding: 15px;
+}

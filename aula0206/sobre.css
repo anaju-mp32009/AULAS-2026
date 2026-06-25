@@ -1,0 +1,28 @@
+body {
+    background-color: white;
+    font-family: "Times New Roman", serif;
+}
+
+.titulo-principal {
+    background-color: bisque;
+    color: brown;
+}
+
+h2 {
+    color: black;
+}
+
+.paragrafo1 {
+    color: orangered;
+    background-color: azure;
+}
+
+.paragrafo2 {
+    color: burlywood;
+    background-color: azure;
+}
+
+.paragrafo3 {
+    color: darkred;
+    background-color: azure;
+}
